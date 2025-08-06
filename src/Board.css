@@ -1,0 +1,115 @@
+.board-wrapper {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.board-svg-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  pointer-events: none;
+  z-index: 2;
+}
+
+.board {
+  display: grid;
+  grid-template-columns: repeat(10, 1fr);
+  grid-template-rows: repeat(10, 1fr);
+  gap: 2px;
+  width: 90vw;
+  max-width: 420px;
+  aspect-ratio: 1 / 1;
+  height: auto;
+  margin: 20px auto;
+  border: 3px solid #222;
+  background-color: #f0f0f0;
+  box-sizing: content-box;
+  min-width: 220px;
+  min-height: 220px;
+}
+
+.board-cell {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  background-color: #fff;
+  border: 2px solid #bbb;
+  font-size: 12px;
+  font-weight: bold;
+  color: #333;
+  border-radius: 7px;
+  transition: box-shadow 0.2s, background-color 0.2s;
+  position: relative;
+  padding: 2px 1px 1px 1px;
+  min-width: 0;
+  min-height: 0;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.03);
+}
+
+.board-cell:hover {
+  background-color: #e3f0fa;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+  z-index: 2;
+  cursor: pointer;
+}
+
+.snake-start {
+  background-color: #ff6b6b !important;
+  color: white;
+  font-weight: bold;
+  border: 2px solid #c0392b;
+}
+
+.snake-start:hover {
+  background-color: #ff5252 !important;
+}
+
+.ladder-start {
+  background-color: #51cf66 !important;
+  color: white;
+  font-weight: bold;
+  border: 2px solid #218838;
+}
+
+.ladder-start:hover {
+  background-color: #40c057 !important;
+}
+
+.cell-number {
+  font-size: 10px;
+  margin-bottom: 1px;
+  opacity: 0.7;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.player-tokens {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px;
+  justify-content: center;
+  align-items: center;
+  margin-top: 1px;
+}
+
+.player-token {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 10px;
+  font-weight: bold;
+  color: #fff;
+  background: linear-gradient(135deg, #007bff 60%, #0056b3 100%);
+  border: 1.5px solid #fff;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.10);
+  letter-spacing: 0.5px;
+}
+
+.player-token.player2 {
+  background: linear-gradient(135deg, #ff3b3b 60%, #b30000 100%);
+}
